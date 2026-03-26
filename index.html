@@ -13,7 +13,22 @@
     </header>
     <div id="new-task">
       <h2>Lets get started!</h2>
-      <input type="text" id="task-input" placeholder="Enter a new task" />
+      <div class="input-container">
+        <label for="task-title">Task Title</label>
+        <input type="text" id="task-title" placeholder="Clean the Bathroom" />
+        <label for="task-description">Task Description</label>
+        <input
+          type="text"
+          id="task-description"
+          placeholder="Wipe the counters, scrub the tub, and mop the floor"
+        />
+        <label for="task-priority">Task Priority</label>
+        <input
+          type="text"
+          id="task-priority"
+          placeholder="1-5, 1 being the highest priority"
+        />
+      </div>
       <button id="add-task">Add Task</button>
     </div>
     <main>
