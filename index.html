@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>MODAL LAB</h1>
+      <p>what COULD you do, that you SHOULD do, that you WOULD do?</p>
+    </header>
+    <div id="new-task">
+      <h2>Lets get started!</h2>
+      <input type="text" id="task-input" placeholder="Enter a new task" />
+      <button id="add-task">Add Task</button>
+    </div>
+    <main>
+      <section class="status-container" id="tasks">
+        <h2>Tasks</h2>
+        <div class="list-container">
+          <ul id="task-list"></ul>
+        </div>
+      </section>
+      <section class="status-container" id="in-progress">
+        <h2>In Progress</h2>
+        <div class="list-container">
+          <ul id="in-progress-list"></ul>
+        </div>
+      </section>
+      <section class="status-container" id="completed">
+        <h2>Completed</h2>
+        <div class="list-container">
+          <ul id="completed-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 Task Manager &copy; Devin McEwan</p>
+    </footer>
+  </body>
+  <script src="./scripts/script.js"></script>
+</html>
